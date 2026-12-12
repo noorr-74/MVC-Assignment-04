@@ -1,0 +1,19 @@
+@model CategoryViewModel
+@{
+    ViewData["Title"] = "Delete category";
+}
+
+<h1 class="h3">Delete category</h1>
+<div class="alert alert-warning">
+    Are you sure you want to delete <strong>@Model.Name</strong>?
+    @if (Model.Products.Any())
+    {
+        <div class="mt-2">It still has @Model.Products.Count product(s), so it cannot be deleted yet.</div>
+    }
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger" disabled="@(Model.Products.Any())">Delete</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">Cancel</a>
+</form>

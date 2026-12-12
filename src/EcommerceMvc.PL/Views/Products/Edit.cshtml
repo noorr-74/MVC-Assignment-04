@@ -1,0 +1,16 @@
+@model ProductViewModel
+@using Microsoft.AspNetCore.Mvc.Rendering
+@{
+    ViewData["Title"] = "Edit product";
+}
+
+<h1 class="h3">Edit product</h1>
+
+<form asp-action="Edit" method="post" enctype="multipart/form-data" class="col-md-6">
+    <input type="hidden" asp-for="Id" />
+    <partial name="_ProductForm" model="Model" />
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a class="btn btn-outline-secondary" asp-action="Index">Cancel</a>
+</form>
+
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EcommerceMvc.BLL/EcommerceMvc.BLL.csproj" />
+    <Project Path="src/EcommerceMvc.DAL/EcommerceMvc.DAL.csproj" />
+    <Project Path="src/EcommerceMvc.PL/EcommerceMvc.PL.csproj" />
+  </Folder>
+</Solution>
